@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Custom"
+
+[[mods]]
+modId="ragdollifiedreactions"
+version="0.1.3-BETA"
+displayName="Ragdollified Reactions"
+authors="raiiiden"
+description='''Players ragdoll in reaction to the world: crashes, hard landings, big knockback and explosions. Press H to ragdoll yourself.'''
+
+[[dependencies.ragdollifiedreactions]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ragdollifiedreactions]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+# Ragdollified owns the body, its simulation and its multiplayer streaming; this mod only decides when a player becomes one.
+[[dependencies.ragdollifiedreactions]]
+    modId="ragdollified"
+    mandatory=true
+    versionRange="[1.2.1,)"
+    ordering="AFTER"
+    side="BOTH"
